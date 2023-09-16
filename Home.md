@@ -58,4 +58,10 @@ Realizar Consulta :
 ![ecs 3](https://github.com/bruvalerio/TG0/assets/142839473/46c43b1b-4d99-4caf-9baf-1fc147af2a17)
 ![ecs 4](https://github.com/bruvalerio/TG0/assets/142839473/7f581e3e-b6a7-4f75-b8cb-7034d75b1abc)
 
+Acompanhar Progresso : 
+
+![ecs 5](https://github.com/bruvalerio/TG0/assets/142839473/da7686d4-abbc-46b7-83f9-ee4705dd1e5c)
+![ecs 6](https://github.com/bruvalerio/TG0/assets/142839473/449a4027-8c38-4886-84ec-1e4e4443b560)
+
+
 
