@@ -42,7 +42,7 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 - Qualificação dos consultores: Garantir que os consultores na plataforma sejam qualificados e éticos é fundamental para evitar problemas de reputação e legais.
 
 
-TG1 : Diagrama de casos de Uso
+<h4>TG1 : Diagrama de casos de Uso </h4>
 
 ![Captura de tela 2023-09-16 152400](https://github.com/bruvalerio/TG0/assets/142839473/464ee464-3838-42c5-80c2-74efa989a1d5)
 
