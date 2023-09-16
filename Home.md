@@ -48,6 +48,14 @@ TG1 : Diagrama de casos de Uso
 
 TG2 : Especificação de Casos de Uso
 
+Buscar Consultores:
+
 ![ecs 1 ](https://github.com/bruvalerio/TG0/assets/142839473/582bb1d5-1123-4087-a4c0-e72e695db464)
 ![ecs 2](https://github.com/bruvalerio/TG0/assets/142839473/fcb79e5d-c69e-43f8-b44c-9f9c767a7431)
+
+Realizar Consulta :
+
+![ecs 3](https://github.com/bruvalerio/TG0/assets/142839473/46c43b1b-4d99-4caf-9baf-1fc147af2a17)
+![ecs 4](https://github.com/bruvalerio/TG0/assets/142839473/7f581e3e-b6a7-4f75-b8cb-7034d75b1abc)
+
 
