@@ -46,19 +46,19 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 
 ![Captura de tela 2023-09-16 152400](https://github.com/bruvalerio/TG0/assets/142839473/464ee464-3838-42c5-80c2-74efa989a1d5)
 
-TG2 : Especificação de Casos de Uso
+<h4>TG2 : Especificação de Casos de Uso</h4>
 
-Buscar Consultores:
+- Buscar Consultores:
 
 ![ecs 1 ](https://github.com/bruvalerio/TG0/assets/142839473/582bb1d5-1123-4087-a4c0-e72e695db464)
 ![ecs 2](https://github.com/bruvalerio/TG0/assets/142839473/fcb79e5d-c69e-43f8-b44c-9f9c767a7431)
 
-Realizar Consulta :
+- Realizar Consulta :
 
 ![ecs 3](https://github.com/bruvalerio/TG0/assets/142839473/46c43b1b-4d99-4caf-9baf-1fc147af2a17)
 ![ecs 4](https://github.com/bruvalerio/TG0/assets/142839473/7f581e3e-b6a7-4f75-b8cb-7034d75b1abc)
 
-Acompanhar Progresso : 
+- Acompanhar Progresso : 
 
 ![ecs 5](https://github.com/bruvalerio/TG0/assets/142839473/da7686d4-abbc-46b7-83f9-ee4705dd1e5c)
 ![ecs 6](https://github.com/bruvalerio/TG0/assets/142839473/449a4027-8c38-4886-84ec-1e4e4443b560)
