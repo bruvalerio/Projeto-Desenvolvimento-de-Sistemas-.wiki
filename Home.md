@@ -40,3 +40,9 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 - Aceitação do mercado: Existe o risco de a plataforma não ser adotada pelo mercado ou enfrentar forte concorrência.
 - Privacidade e segurança de dados: Os riscos relacionados à privacidade e segurança de dados são críticos, pois lidaremos com informações de saúde sensíveis.
 - Qualificação dos consultores: Garantir que os consultores na plataforma sejam qualificados e éticos é fundamental para evitar problemas de reputação e legais.
+
+
+TG1 : Diagrama de casos de Uso
+
+![image](https://github.com/bruvalerio/TG0/assets/142839473/fa7712a0-2dae-4085-97f0-5865067411bc)
+
