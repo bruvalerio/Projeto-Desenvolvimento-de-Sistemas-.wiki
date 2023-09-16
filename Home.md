@@ -44,5 +44,4 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 
 TG1 : Diagrama de casos de Uso
 
-![image](https://github.com/bruvalerio/TG0/assets/142839473/fa7712a0-2dae-4085-97f0-5865067411bc)
-
+![Captura de tela 2023-09-16 152400](https://github.com/bruvalerio/TG0/assets/142839473/464ee464-3838-42c5-80c2-74efa989a1d5)
