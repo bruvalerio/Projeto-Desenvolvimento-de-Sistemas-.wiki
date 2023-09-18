@@ -64,5 +64,7 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 ![ecs 5](https://github.com/bruvalerio/TG0/assets/142839473/da7686d4-abbc-46b7-83f9-ee4705dd1e5c)
 ![ecs 6](https://github.com/bruvalerio/TG0/assets/142839473/449a4027-8c38-4886-84ec-1e4e4443b560)
 
+<h4>Diagrama de Classes</h4>
+
 
 
