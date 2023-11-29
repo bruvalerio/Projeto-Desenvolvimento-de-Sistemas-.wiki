@@ -73,7 +73,10 @@ O produto de software a ser desenvolvido é uma plataforma online de consultoria
 ![image](https://github.com/bruvalerio/Projeto-Desenvolvimento-de-Sistemas-/assets/142839473/15baaca1-3341-49ad-99e3-472fc2595f5e)
 
 
-<h4> TG5 : </h4>
+<h4> TG5 : Diagrama de Sequencia Detalhado </h4>
+
+![image](https://github.com/bruvalerio/Projeto-Desenvolvimento-de-Sistemas-/assets/142839473/9aa41751-6258-40b0-96b2-6dc8f4bfa711)
+
 
 <h4> TG6 : Diagrama de classe De Projeto </h4>
 
